@@ -1,0 +1,45 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local environments
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Microsoft Office files
+~$*.xlsx
+~$*.docx
+~$*.xls
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.log
+
+# QGIS temporary and backup files
+*.qgs~
+*.qgz~
+*.gpkg-wal
+*.gpkg-shm
+
+# Database credentials
+.my.cnf
+credentials.json
+secrets.json
+
+# Experimental SQL scripts
+test_database_setup*.sql
