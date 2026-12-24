@@ -6,7 +6,12 @@ An end-to-end data analytics project examining macroeconomic developments, globa
 
 **Study period:** 2018–2025  
 **Author:** Rand Aqrabawi  
+<<<<<<< HEAD
 **Status:**  Completed and published.
+=======
+**Status:** Analysis completed — final publication review in progress.
+
+>>>>>>> 7959d5f2232119d83ea1dbb1bc503517cfd0f354
 ## Research Objectives
 
 - Evaluate macroeconomic developments in Russia and Ukraine.
