@@ -6,8 +6,7 @@ An end-to-end data analytics project examining macroeconomic developments, globa
 
 **Study period:** 2018–2025  
 **Author:** Rand Aqrabawi  
-**Status:** Pre-publication draft — pending final verification and 2026 data update.
-
+**Status:**  Completed and published.
 ## Research Objectives
 
 - Evaluate macroeconomic developments in Russia and Ukraine.
@@ -140,6 +139,63 @@ The analytical approach is descriptive and exploratory. Observed associations do
 Outstanding verification requirements include source-date validation, cross-platform trade reconciliation, regional aggregate handling, measurement-unit verification and the incorporation of available 2026 data.
 
 Some data preparation steps were performed manually in Excel. Full automated end-to-end reproducibility is therefore not claimed.
+### Cross-platform Trade Data Coverage
+
+The SQL dataset contains 6,484 international trade records, while the validated Python dataset contains 4,818 records. The difference of 1,666 records corresponds to Ukrainian import observations, which are absent from the Python dataset.
+
+Power BI and SQL include Ukrainian import data. Python-based trade findings are therefore restricted to the available trade series. Matching record counts across the remaining trade categories do not independently establish full value-level equivalence.
+
+### Measurement and Aggregation Limitations
+
+- Energy import volumes retain the measurement units reported by the original data providers.
+- Natural gas and LNG import volumes are presented separately and should not be added together without verifying their definitions and measurement basis.
+- Regional aggregates may overlap with individual country observations and must not be combined when calculating country-level totals.
+- Exchange rate indices are relative to the 2018 baseline.
+- Pre- and post-2022 comparisons are descriptive and do not establish causality.
+- Full record-level reconciliation across all analytical platforms has not been completed.
+
+## Geospatial Analysis
+
+The following maps illustrate the geographical distribution of merchandise exports and Russian LNG imports in 2025.
+
+### Russian Merchandise Exports
+
+![Russian Exports](GIS_Analysis/Maps/01_Russian_Exports_2025.png)
+
+### Ukrainian Merchandise Exports
+
+![Ukrainian Exports](GIS_Analysis/Maps/02_Ukrainian_Exports_2025.png)
+
+### Russian LNG Imports by Destination
+
+![Russian LNG Imports](GIS_Analysis/Maps/03_Russian_LNG_Imports_2025.png)
+
+## Python Statistical Analysis
+
+The statistical analysis includes descriptive statistics, energy price volatility, correlation analysis, and pre- and post-2022 economic comparisons.
+
+### Rolling Energy Price Volatility
+
+![Rolling Volatility](Python_Analysis/Figures/07_Rolling_Volatility.png)
+
+### Macroeconomic Correlation Analysis — Ukraine
+
+![Pearson Correlation](Python_Analysis/Figures/09_Ukraine_Pearson_Correlation.png)
+
+### Pre- and Post-2022 Macroeconomic Comparison
+
+![Macroeconomic Comparison](Python_Analysis/Figures/12_Macroeconomic_Period_Comparison.png)
+
+All 16 statistical visualizations and supporting analytical outputs are available in the `Python_Analysis` directory.
+
+## Power BI Interactive Dashboard
+
+The Power BI report consists of eight analytical pages covering macroeconomic indicators, energy production, energy prices, international trade, European energy security, geospatial analysis, and key findings.
+
+![Power BI Dashboard](Power_BI_Dashboard_Preview.png)
+
+The report includes interactive filters, DAX measures, dynamic KPIs, historical trends, and data quality indicators.
+
 
 ## Author
 
