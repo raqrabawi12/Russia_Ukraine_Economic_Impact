@@ -6,12 +6,8 @@ An end-to-end data analytics project examining macroeconomic developments, globa
 
 **Study period:** 2018–2025  
 **Author:** Rand Aqrabawi  
-<<<<<<< HEAD
-**Status:**  Completed and published.
-=======
-**Status:** Analysis completed — final publication review in progress.
+**Status:** Analysis completed — ready for publication.
 
->>>>>>> 7959d5f2232119d83ea1dbb1bc503517cfd0f354
 ## Research Objectives
 
 - Evaluate macroeconomic developments in Russia and Ukraine.
@@ -111,7 +107,7 @@ The project integrates ten analytical datasets covering:
 - Ukrainian merchandise exports declined by approximately 43.3% between 2021 and 2025.
 - EU imports of Russian natural gas declined by approximately 67.3% between 2021 and 2025.
 
-These findings are provisional and subject to final source verification.
+These findings reflect the available 2018–2025 data and should be interpreted in accordance with the documented methodological and data quality limitations.
 
 ## Project Deliverables
 
@@ -141,7 +137,7 @@ The project distinguishes missing observations from genuine zero values and docu
 
 The analytical approach is descriptive and exploratory. Observed associations do not establish causality.
 
-Outstanding verification requirements include source-date validation, cross-platform trade reconciliation, regional aggregate handling, measurement-unit verification and the incorporation of available 2026 data.
+The analytical scope is limited to 2018–2025. Remaining verification limitations include full source-level reconciliation, cross-platform value consistency, regional aggregate handling and measurement definitions.
 
 Some data preparation steps were performed manually in Excel. Full automated end-to-end reproducibility is therefore not claimed.
 ### Cross-platform Trade Data Coverage
