@@ -6,7 +6,7 @@ An end-to-end data analytics project examining macroeconomic developments, globa
 
 **Study period:** 2018–2025  
 **Author:** Rand Aqrabawi  
-**Status:** Analysis completed — ready for publication.
+**Status:** Completed and published.
 
 ## Research Objectives
 
