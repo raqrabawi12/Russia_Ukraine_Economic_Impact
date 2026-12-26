@@ -8,6 +8,13 @@ An end-to-end data analytics project examining macroeconomic developments, globa
 **Author:** Rand Aqrabawi  
 **Status:** Completed and published.
 
+## Live Interactive Dashboard
+
+(https://app.powerbi.com/view?r=eyJrIjoiODNjYzVlY2ItOTEyMi00NGZjLTljM2ItNDljNTc4NjMyMjhlIiwidCI6Ijc2NWUxOWI5LWJjMmEtNGU1NC1iNzY5LWI2ZWY4ODQ2YWM5MyIsImMiOjEwfQ%3D%3D)
+
+Explore the interactive report directly in your browser.
+No download or sign-in required.
+
 ## Research Objectives
 
 - Evaluate macroeconomic developments in Russia and Ukraine.
